@@ -1,0 +1,48 @@
+app:
+  title: "Polymarket Forward Tester"
+  poll_interval_s: 1.0
+  max_unique_markets: 50
+  max_markets_per_key: 5
+  initial_balance: 1000.0
+  max_position_size: 100.0
+  max_history_points: 3600
+  max_error_log_entries: 100
+
+api:
+  clob_url: "https://clob.polymarket.com"
+  gamma_url: "https://gamma-api.polymarket.com"
+  timeout_s: 10
+  use_mock_data: false
+
+strategies:
+  - name: "BTC Threshold High"
+    target_market: "bitcoin-1h"
+    params:
+      threshold: 0.65
+      side: "yes"
+      size: 10.0
+    code: null
+
+  - name: "BTC Threshold Low"
+    target_market: "bitcoin-1h"
+    params:
+      threshold: 0.35
+      side: "no"
+      size: 10.0
+    code: null
+
+  - name: "Trump Election Momentum"
+    target_market: "trump-election"
+    params:
+      momentum_window: 5
+      entry_delta: 0.03
+      size: 15.0
+    code: null
+
+  - name: "ETH Price Swing"
+    target_market: "ethereum-price"
+    params:
+      threshold: 0.50
+      side: "yes"
+      size: 12.0
+    code: null

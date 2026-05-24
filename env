@@ -1,0 +1,6 @@
+# Local environment — edit this file to override defaults.
+# This file is git-ignored. See `.env.example` for documentation.
+
+POLYMARKET_API_KEY=
+USE_MOCK_DATA=false
+LOG_LEVEL=WARNING
